@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="avatar-container">
+                <div class="avatar">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <div class="status-indicator"></div>
+            </div>
+            <div class="header-info">
+                <h1>Support Assistant</h1>
+                <p>Online & Ready to Help</p>
+            </div>
+            <button class="icon-button" id="settings-btn" title="Reset API Key"><i
+                    class="fa-solid fa-ellipsis-vertical"></i></button>
+        </header>
+
+        <div class="chat-messages" id="chat-messages">
+            <!-- Initial welcome message (optional, but a good UI practice) -->
+            <div class="message bot">
+                Hi! I'm your smart support assistant. Feel free to ask me about your account, billing, coding, general
+                knowledge, or anything else you need help with!
+            </div>
+        </div>
+
+        <div class="typing-indicator" id="typing-indicator" style="display: none;">
+            <span></span><span></span><span></span>
+        </div>
+
+        <form class="chat-input-container" id="chat-form">
+            <button type="button" class="icon-button attach-btn"><i class="fa-solid fa-paperclip"></i></button>
+            <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+            <button type="submit" class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </div>
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>
