@@ -104,7 +104,7 @@ IMPORTANT:
             }
         }
 
-        // Add user message to history
+       // Add user message to history
         chatHistory.push({
             role: "user",
             parts: [{ text: userText }]
@@ -128,7 +128,7 @@ IMPORTANT:
                 
                 if (modelsData.error) throw new Error(modelsData.error.message);
                 
-                // Find a valid text generation model
+                //find a valid text generation model
                 const validModel = modelsData.models.find(m => 
                     m.supportedGenerationMethods && 
                     m.supportedGenerationMethods.includes('generateContent') &&
